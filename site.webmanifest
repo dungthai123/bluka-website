@@ -1,0 +1,16 @@
+{
+ "name": "BLUKA – Vật tư nội thất 3 miền",
+ "short_name": "BLUKA",
+ "lang": "vi",
+ "start_url": "./",
+ "display": "browser",
+ "theme_color": "#156c57",
+ "background_color": "#ffffff",
+ "icons": [
+  {
+   "src": "assets/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

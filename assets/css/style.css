@@ -113,7 +113,7 @@ a:hover>.arr,button:hover>.arr{transform:translateX(5px)}
 @keyframes ring{to{stroke-dashoffset:0}}
 .dots .pp::after{display:none}
 .dots .pp .ico{position:static;transform:none;width:16px;height:16px;stroke:none;fill:#fff}
-.godown{position:absolute;z-index:3;right:calc(max(24px,50vw - 600px));bottom:52px;width:50px;height:50px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.godown{position:absolute;z-index:3;right:max(84px,50vw - 600px);bottom:52px;width:50px;height:50px;border-radius:50%;background:var(--green);display:grid;place-items:center}
 .godown .ico{animation:bob 1.8s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(5px)}}
 

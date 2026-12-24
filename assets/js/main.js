@@ -10,6 +10,11 @@
     none: 'No suggestions on this page. Press Enter to search the whole bluka.vn store (in Vietnamese).',
     head: 'BLUKA quote request', name: 'Name', tel: 'Phone', group: 'Product group', msg: 'Details', ask: 'Please advise',
     copied: 'Copied. Open Zalo and paste to send:', copy: 'Copy the text below and send it by Zalo or email:', zalo: 'Open Zalo +84 928 930 123', mail: 'Send by email'
+  } : root.lang.startsWith('zh') ? {
+    play: '继续轮播', pause: '暂停轮播', open: '打开菜单', close: '关闭菜单', cat: '产品分类',
+    none: '本页没有匹配的产品。按回车键可在 bluka.vn 商城中搜索（越南语）。',
+    head: 'BLUKA 报价请求', name: '姓名', tel: '电话', group: '产品类别', msg: '内容', ask: '需要进一步咨询',
+    copied: '内容已复制。打开 Zalo 粘贴即可发送：', copy: '请复制以下内容，通过 Zalo 或邮件发送：', zalo: '打开 Zalo +84 928 930 123', mail: '通过邮件发送'
   } : {
     play: 'Tiếp tục trình chiếu', pause: 'Tạm dừng trình chiếu', open: 'Mở menu', close: 'Đóng menu', cat: 'Danh mục',
     none: 'Chưa có gợi ý trên trang này. Nhấn Enter để tìm trong toàn bộ cửa hàng bluka.vn.',
@@ -217,7 +222,7 @@
   burger.onclick = () => menu(!root.classList.contains('menu-open'));
   $('#nav').onclick = e => { if (e.target.closest('a')) menu(false); };
   addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
-  matchMedia('(min-width:1241px)').addEventListener('change', () => menu(false));
+  matchMedia('(min-width:1301px)').addEventListener('change', () => menu(false));
 
   const links = $$('#nav>li>a');
   const spy = new IntersectionObserver(es => es.forEach(e => {

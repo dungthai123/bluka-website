@@ -11,10 +11,9 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://bluka.vn/zh/">
 <link rel="alternate" hreflang="x-default" href="https://bluka.vn/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-<meta name="theme-color" content="#156c57">
+<meta name="theme-color" content="#ff6a13">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="BLUKA">
 <meta property="og:url" content="https://bluka-website.vercel.app/">
 <meta property="og:title" content="BLUKA | Phụ kiện nội thất, tay nắm tủ, phụ kiện ngành gỗ">
@@ -28,9 +27,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" as="image" type="image/webp" href="assets/img/hero-kitchen.webp" media="(min-width:761px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/img/hero-kitchen-m.webp" media="(max-width:760px)" fetchpriority="high">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-vietnamese-wght-normal.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin.woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="assets/css/style.css">
 <script type="application/ld+json">
@@ -44,8 +41,8 @@
    "alternateName": "Bluka",
    "legalName": "Công ty TNHH Đầu tư và Phát triển Thương mại Nhật Anh",
    "url": "https://bluka.vn/",
-   "image": "https://bluka.vn/assets/img/og-bluka.jpg",
-   "logo": "https://bluka.vn/assets/img/icon-512.png",
+   "image": "https://bluka-website.vercel.app/assets/img/og-bluka.jpg",
+   "logo": "https://bluka-website.vercel.app/assets/img/icon-512.png",
    "description": "BLUKA cung cấp sỉ và lẻ tay nắm tủ, bản lề, ray trượt, đèn LED, phụ kiện bếp và cửa cho đại lý, xưởng nội thất, công trình. Báo giá: 092 893 0123.",
    "telephone": "+84928930123",
    "email": "bluka.vn@gmail.com",
@@ -90,7 +87,7 @@
    "about": {
     "@id": "https://bluka.vn/#store"
    },
-   "primaryImageOfPage": "https://bluka.vn/assets/img/og-bluka.jpg"
+   "primaryImageOfPage": "https://bluka-website.vercel.app/assets/img/og-bluka.jpg"
   },
   {
    "@type": "ItemList",
@@ -195,402 +192,180 @@
 }
 </script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Đến nội dung chính</a>
 
-<!-- ===== HEADER ===== -->
-<header class="head" id="head">
-  <div class="in">
-    <a class="logo" href="#top" aria-label="BLUKA, về đầu trang">bluka<small>VẬT TƯ NỘI THẤT 3 MIỀN</small></a>
-    <nav aria-label="Menu chính">
-      <ul class="nav" id="nav">
-        <li><a class="on" href="#top">Trang chủ</a></li>
-        <li><a href="#gioi-thieu">Giới thiệu</a></li>
-        <li><a href="#danh-muc">Sản phẩm</a><div class="sub"><ul><li><a href="https://bluka.vn/danh-muc/tay-nam-tu">Tay nắm tủ</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go">Phụ kiện ngành gỗ</a></li><li><a href="https://bluka.vn/danh-muc/den-led-trang-tri">Đèn LED trang trí</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-bep">Phụ kiện tủ bếp</a></li><li><a href="https://bluka.vn/danh-muc/thiet-bi-bep">Thiết bị bếp</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-cua">Phụ kiện cửa</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-kinh">Phụ kiện kính</a></li></ul></div></li>
-        <li><a href="#giai-phap">Giải pháp</a></li>
-        <li><a href="#mua-hang">Mua hàng</a></li>
-        <li><a href="#tin-tuc">Tin tức</a><div class="sub"><ul><li><a href="https://bluka.vn/tin-tuc/chia-se-kinh-nghiem">Chia sẻ kinh nghiệm</a></li><li><a href="https://bluka.vn/tin-tuc/nguon-hang">Nguồn hàng</a></li><li><a href="https://bluka.vn/tin-tuc/review-san-pham">Review sản phẩm</a></li></ul></div></li>
-        <li><a href="#lien-he">Liên hệ</a></li>
-      </ul>
-    </nav>
-    <div class="tools">
-      <button class="tool" id="openFind" aria-label="Tìm kiếm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg><span>Tìm kiếm</span></button>
-      <div class="lang" role="group" aria-label="Ngôn ngữ"><a href="#top" lang="vi" hreflang="vi" title="Tiếng Việt" aria-current="true">VI</a><a href="en/index.html" lang="en" hreflang="en" title="English">EN</a><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans" title="简体中文">中</a></div>
-      <a class="cta" href="#bao-gia">Báo giá</a>
-      <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="nav"><span><i></i><i></i></span></button>
-    </div>
-  </div>
-</header>
+<!-- ===== THANH THÔNG TIN + HEADER ===== -->
+<div class="bar0"><div class="w"><a href="https://www.google.com/maps/search/?api=1&amp;query=198+C%E1%BB%B1+Kh%C3%AA+Thanh+Oai+H%C3%A0+N%E1%BB%99i" rel="noopener">198 Cự Khê, Thanh Oai, Hà Nội</a><a href="mailto:bluka.vn@gmail.com">bluka.vn@gmail.com</a><div class="lang" role="group" aria-label="Ngôn ngữ"><a href="#top" lang="vi" hreflang="vi" title="Tiếng Việt" aria-current="true">VI</a><a href="en/index.html" lang="en" hreflang="en" title="English">EN</a><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans" title="简体中文">中文</a></div></div></div>
+<header class="hd" id="head"><div class="w">
+  <a class="logo" href="#top" aria-label="BLUKA, về đầu trang">bluka</a>
+  <nav aria-label="Menu chính"><ul class="nav" id="nav">
+    <li><a href="#danh-muc">Sản phẩm</a><ul class="sub"><li><a href="https://bluka.vn/danh-muc/tay-nam-tu">Tay nắm tủ</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go">Phụ kiện ngành gỗ</a></li><li><a href="https://bluka.vn/danh-muc/den-led-trang-tri">Đèn LED trang trí</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-bep">Phụ kiện tủ bếp</a></li><li><a href="https://bluka.vn/danh-muc/thiet-bi-bep">Thiết bị bếp</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-cua">Phụ kiện cửa</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-kinh">Phụ kiện kính</a></li></ul></li>
+    <li><a href="#gioi-thieu">Giới thiệu</a></li>
+    <li><a href="#giai-phap">Giải pháp</a></li>
+    <li><a href="#mua-hang">Mua hàng</a></li>
+    <li><a href="#tin-tuc">Tin tức</a></li>
+    <li><a href="#lien-he">Liên hệ</a></li>
+  </ul></nav>
+  <button class="sq" id="openFind" aria-label="Tìm kiếm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg></button>
+  <a class="tel" href="tel:+84928930123"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><span>092 893 0123</span></a>
+  <button class="sq burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="nav"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <i class="prog" id="prog" aria-hidden="true"></i>
+</div></header>
 
 <main id="main">
-<!-- ===== HERO SLIDER ===== -->
-<section class="hero" id="top" aria-roledescription="carousel" aria-label="Giới thiệu nổi bật">
-  <div class="slide on">
-    <picture><source media="(max-width:760px)" srcset="assets/img/hero-kitchen-m.webp" width="620" height="928"><img src="assets/img/hero-kitchen.webp" alt="Căn bếp hiện đại tủ xanh rêu và gỗ sáng, tay nắm màu đồng" width="1648" height="928" fetchpriority="high"></picture>
-    <div class="wrap">
-      <h1 class="t"><span><i>Phụ kiện nội thất tinh tế</i></span><span><i>nâng tầm không gian</i></span></h1>
-      <p>BLUKA cung cấp vật tư và phụ kiện nội thất đa dạng, đồng hành cùng nhà thiết kế, đại lý và xưởng thi công.</p>
-      <a class="btn" href="#danh-muc">Khám phá sản phẩm <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-  <div class="slide" aria-hidden="true">
-    <img src="assets/img/about-bluka.webp" alt="Đảo bếp màu xanh rêu với tay nắm thanh inox" width="1100" height="990" loading="lazy" decoding="async">
-    <div class="wrap">
-      <p class="t"><span><i>Vật tư đồng bộ</i></span><span><i>cho mọi công trình</i></span></p>
-      <p>Từ bản lề, ray trượt đến đèn LED và thiết bị bếp, một đầu mối cho toàn bộ hạng mục tủ gỗ.</p>
-      <a class="btn" href="#giai-phap">Xem giải pháp <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-  <div class="slide" aria-hidden="true">
-    <img src="assets/img/catalog-hardware.webp" alt="Bộ sưu tập tay nắm tủ, núm tủ và bản lề nhiều màu hoàn thiện" width="1000" height="1000" loading="lazy" decoding="async">
-    <div class="wrap">
-      <p class="t"><span><i>Giá sỉ cho đại lý</i></span><span><i>và xưởng nội thất</i></span></p>
-      <p>Gửi danh sách vật tư, BLUKA kiểm tra tồn kho và báo giá theo số lượng.</p>
-      <a class="btn" href="#bao-gia">Nhận báo giá <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-  <div class="dots" id="dots">
-    <button class="on" aria-label="Slide 1" aria-current="true"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16"/></svg></button><button aria-label="Slide 2"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16"/></svg></button><button aria-label="Slide 3"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16"/></svg></button>
-    <button class="pp" id="pp" aria-label="Tạm dừng trình chiếu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
-  </div>
-  <a class="godown" href="#gioi-thieu" aria-label="Xuống phần giới thiệu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg></a>
-</section>
-
-<!-- ===== GIỚI THIỆU ===== -->
-<section class="about lines" id="gioi-thieu">
-  <div class="wrap">
-    <h2 class="giant split " id="h-gt"><b>Bluka.</b> Giá trị đến từ <b>từng chi tiết</b> và sự <b>an tâm</b> khi thi công</h2>
-  </div>
-  <div class="narrow">
-    <div class="big">
-      <div class="pic cur"><img src="assets/img/blog-materials.webp" alt="Tay nắm tủ các màu đen, đồng, xanh rêu và bản lề inox trên nền đá" width="900" height="550" loading="lazy" decoding="async"></div>
-      <svg class="mark" data-spin viewBox="15 5 180 270" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M20 10H60V112.900A85 85 0 1 1 20 185ZM62 185a43 43 0 1 0 86 0 43 43 0 1 0-86 0"/></svg>
-    </div>
-    <div class="txt rv">
-      <p>BLUKA – Vật tư nội thất 3 miền chuyên sỉ và lẻ phụ kiện ngành gỗ, tay nắm tủ, phụ kiện bếp, đèn LED và các giải pháp phục vụ thi công nội thất.</p>
-      <p>Chúng tôi chọn sản phẩm theo nhu cầu thực tế của người thợ, và chú trọng dịch vụ dành cho đại lý, xưởng sản xuất.</p>
-      <a class="btn" href="https://bluka.vn/gioi-thieu">Tìm hiểu về BLUKA <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="duo">
-      <div data-par="-.05"><div class="pic cur"><img src="assets/img/blog-design.webp" alt="Không gian bếp mở liền phòng khách với hệ tủ gỗ và xanh rêu" width="900" height="550" loading="lazy" decoding="async"></div></div>
-      <div data-par=".07"><div class="pic cur"><img src="assets/img/detail-door.webp" alt="Tay nắm cửa và bản lề âm trên cửa gỗ sồi" width="960" height="1050" loading="lazy" decoding="async"></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== DANH MỤC SẢN PHẨM ===== -->
-<section class="show" id="danh-muc" aria-labelledby="h-dm" data-tabs="auto">
-  <h2 class="sr" id="h-dm">Danh mục sản phẩm BLUKA</h2>
-      <div class="pane in" role="tabpanel" id="dm-tay-nam-tu" aria-labelledby="tab-tay-nam-tu">
-        <div class="bg"><img src="assets/img/category-handles.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-        <div class="wrap">
-          <article class="card">
-            <img src="assets/img/sp-tay-nam-ban-nguyet.webp" alt="Tay nắm tủ BLUKA" width="640" height="640" loading="lazy" decoding="async">
-            <h3>Tay nắm tủ</h3>
-            <p>Tay nắm âm, tay nắm móc, núm tròn, kiểu cổ điển và hiện đại cho tủ bếp, tủ áo và ngăn kéo.</p>
-            <div class="tags"><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-am">Tay nắm âm</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-moc">Tay nắm móc</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-num-tron">Núm tròn</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-tu-co-dien">Cổ điển</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-tu-hien-dai">Hiện đại</a></div>
-            <a class="more" href="https://bluka.vn/danh-muc/tay-nam-tu">Xem tay nắm tủ<span class="sq"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
-          </article>
-        </div>
-      </div>
-      <div class="pane" role="tabpanel" id="dm-phu-kien-nganh-go" aria-labelledby="tab-phu-kien-nganh-go" hidden>
-        <div class="bg"><img src="assets/img/category-furniture-hardware.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-        <div class="wrap">
-          <article class="card">
-            <img src="assets/img/sp-ban-le-giam-chan.webp" alt="Phụ kiện ngành gỗ BLUKA" width="640" height="640" loading="lazy" decoding="async">
-            <h3>Phụ kiện ngành gỗ</h3>
-            <p>Bản lề, ray trượt, chốt liên kết, ốc vít, keo dán và khóa tủ cho xưởng mộc và đội thi công.</p>
-            <div class="tags"><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/ban-le">Bản lề</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/ray-truot">Ray trượt</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/chot-go">Chốt gỗ</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/khoa-tu-go">Khóa tủ gỗ</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/dinh-oc-vit">Đinh ốc vít</a></div>
-            <a class="more" href="https://bluka.vn/danh-muc/phu-kien-nganh-go">Xem phụ kiện ngành gỗ<span class="sq"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
-          </article>
-        </div>
-      </div>
-      <div class="pane" role="tabpanel" id="dm-den-led-trang-tri" aria-labelledby="tab-den-led-trang-tri" hidden>
-        <div class="bg"><img src="assets/img/category-lighting.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-        <div class="wrap">
-          <article class="card">
-            <img src="assets/img/sp-thanh-nhom-led.webp" alt="Đèn LED trang trí BLUKA" width="640" height="640" loading="lazy" decoding="async">
-            <h3>Đèn LED trang trí</h3>
-            <p>LED thanh nhôm, đèn gắn bản lề, công tắc cảm biến và nguồn 12V cho tủ bếp, tủ áo, kệ trưng bày.</p>
-            <div class="tags"><a href="https://bluka.vn/danh-muc/den-led-trang-tri/led-thanh-nhom">LED thanh nhôm</a><a href="https://bluka.vn/danh-muc/den-led-trang-tri/den-led-ban-le">LED bản lề</a><a href="https://bluka.vn/danh-muc/den-led-trang-tri/cong-tac-cam-bien">Công tắc cảm biến</a><a href="https://bluka.vn/danh-muc/den-led-trang-tri/nguon-12v">Nguồn 12V</a></div>
-            <a class="more" href="https://bluka.vn/danh-muc/den-led-trang-tri">Xem đèn LED trang trí<span class="sq"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
-          </article>
-        </div>
-      </div>
-      <div class="pane" role="tabpanel" id="dm-phu-kien-bep" aria-labelledby="tab-phu-kien-bep" hidden>
-        <div class="bg"><img src="assets/img/category-kitchen-accessories.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-        <div class="wrap">
-          <article class="card">
-            <img src="assets/img/blog-materials.webp" alt="Phụ kiện tủ bếp BLUKA" width="900" height="550" loading="lazy" decoding="async">
-            <h3>Phụ kiện tủ bếp</h3>
-            <p>Phụ kiện cho tủ bếp dưới và các khoang tủ khác, giúp tận dụng không gian và thao tác thuận tay.</p>
-            <div class="tags"><a href="https://bluka.vn/danh-muc/phu-kien-bep/phu-kien-tu-bep-duoi">Tủ bếp dưới</a><a href="https://bluka.vn/danh-muc/phu-kien-bep/phu-kien-tu-bep-khac">Tủ bếp khác</a></div>
-            <a class="more" href="https://bluka.vn/danh-muc/phu-kien-bep">Xem phụ kiện tủ bếp<span class="sq"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
-          </article>
-        </div>
-      </div>
-      <div class="pane" role="tabpanel" id="dm-thiet-bi-bep" aria-labelledby="tab-thiet-bi-bep" hidden>
-        <div class="bg"><img src="assets/img/category-kitchen-equipment.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-        <div class="wrap">
-          <article class="card">
-            <img src="assets/img/blog-lighting.webp" alt="Thiết bị bếp BLUKA" width="900" height="550" loading="lazy" decoding="async">
-            <h3>Thiết bị bếp</h3>
-            <p>Thiết bị bếp đồng bộ với tủ và phụ kiện, để căn bếp hoàn thiện từ một đầu mối cung ứng.</p>
-            <div class="tags"></div>
-            <a class="more" href="https://bluka.vn/danh-muc/thiet-bi-bep">Xem thiết bị bếp<span class="sq"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
-          </article>
-        </div>
-      </div>
-      <div class="pane" role="tabpanel" id="dm-phu-kien-cua" aria-labelledby="tab-phu-kien-cua" hidden>
-        <div class="bg"><img src="assets/img/category-door-hardware.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-        <div class="wrap">
-          <article class="card">
-            <img src="assets/img/detail-door.webp" alt="Phụ kiện cửa BLUKA" width="960" height="1050" loading="lazy" decoding="async">
-            <h3>Phụ kiện cửa</h3>
-            <p>Phụ kiện hoàn thiện cho cửa đi và cửa nội thất, đồng bộ màu sắc với hệ tay nắm trong nhà.</p>
-            <div class="tags"></div>
-            <a class="more" href="https://bluka.vn/danh-muc/phu-kien-cua">Xem phụ kiện cửa<span class="sq"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
-          </article>
-        </div>
-      </div>
-  <div class="tabs6"><div class="wrap" role="tablist" aria-label="Danh mục sản phẩm">
-          <button role="tab" id="tab-tay-nam-tu" aria-controls="dm-tay-nam-tu" aria-selected="true">Tay nắm tủ</button>
-          <button role="tab" id="tab-phu-kien-nganh-go" aria-controls="dm-phu-kien-nganh-go" aria-selected="false" tabindex=-1>Phụ kiện ngành gỗ</button>
-          <button role="tab" id="tab-den-led-trang-tri" aria-controls="dm-den-led-trang-tri" aria-selected="false" tabindex=-1>Đèn LED trang trí</button>
-          <button role="tab" id="tab-phu-kien-bep" aria-controls="dm-phu-kien-bep" aria-selected="false" tabindex=-1>Phụ kiện tủ bếp</button>
-          <button role="tab" id="tab-thiet-bi-bep" aria-controls="dm-thiet-bi-bep" aria-selected="false" tabindex=-1>Thiết bị bếp</button>
-          <button role="tab" id="tab-phu-kien-cua" aria-controls="dm-phu-kien-cua" aria-selected="false" tabindex=-1>Phụ kiện cửa</button>
-  </div></div>
-</section>
-
-<!-- ===== GIÁ TRỊ CỐT LÕI ===== -->
-<section class="core lines" data-tabs>
-  <div class="wrap">
-    <h2 class="giant split " id="h-core"><b>Bluka</b> giá trị cốt lõi</h2>
-    <p class="lead rv">Phụ kiện nội thất không chỉ là vật tư thi công. Đó còn là sự kết hợp giữa công năng, thẩm mỹ và trải nghiệm sử dụng lâu dài.</p>
-  </div>
-  <div class="narrow">
-    <div class="box rv">
-      <div class="img"><img src="assets/img/hero-kitchen.webp" alt="" width="1648" height="928" loading="lazy" decoding="async" class="on"><img src="assets/img/detail-door.webp" alt="" width="960" height="1050" loading="lazy" decoding="async"><img src="assets/img/about-bluka.webp" alt="" width="1100" height="990" loading="lazy" decoding="async"></div>
-      <div class="row">
-        <div class="vt"><strong>Vì sao chọn BLUKA</strong>
-          <div role="tablist" aria-orientation="vertical" aria-label="Giá trị cốt lõi">
-            <button role="tab" id="gt0" aria-controls="gtp0" aria-selected="true">Danh mục đa dạng<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-            <button role="tab" id="gt1" aria-controls="gtp1" aria-selected="false" tabindex=-1>Chú trọng chất lượng<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-            <button role="tab" id="gt2" aria-controls="gtp2" aria-selected="false" tabindex=-1>Đồng hành cùng đối tác<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-          </div></div>
-        <div class="vp">
-            <div role="tabpanel" id="gtp0" aria-labelledby="gt0" class=in><h3>Danh mục đa dạng</h3><p>Nhiều dòng vật tư và phụ kiện phục vụ thi công nội thất, từ chi tiết cơ bản như ốc vít, chốt gỗ đến tay nắm, ray trượt, đèn LED và thiết bị bếp.</p></div>
-            <div role="tabpanel" id="gtp1" aria-labelledby="gt1" hidden><h3>Chú trọng chất lượng</h3><p>Sản phẩm được chọn lọc từ các thương hiệu quen thuộc với thợ và xưởng, kiểm tra nguồn cung và chủng loại trước khi đến tay khách hàng.</p></div>
-            <div role="tabpanel" id="gtp2" aria-labelledby="gt2" hidden><h3>Đồng hành cùng đối tác</h3><p>Tư vấn sản phẩm, báo giá số lượng lớn và cung ứng ổn định cho đại lý, xưởng sản xuất và đơn vị thi công.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== TUYÊN NGÔN + GIẢI PHÁP ===== -->
-<section class="say" id="giai-phap">
-  <svg class="outline" viewBox="15 5 180 270" aria-hidden="true"><path pathLength="1" d="M20 10H60V112.900A85 85 0 1 1 20 185Z"/><circle pathLength="1" cx="105" cy="185" r="43"/></svg>
-  <div class="wrap" style="position:relative">
-    <h2 class="giant split " id="h-gp">Chọn đúng <b>phụ kiện</b><br>tạo nên <b>công trình tốt</b></h2>
-    <p class="sub-l rv">BLUKA hướng đến việc trở thành đối tác cung ứng đáng tin cậy của các xưởng nội thất, đại lý và đơn vị thi công.</p>
-  </div>
-  <div class="zig">
-    <article class="z1 rv"><div class="pic"><img src="assets/img/category-furniture-hardware.webp" alt="Bản lề, tay nắm và núm tủ cho đại lý phụ kiện" width="880" height="650" loading="lazy" decoding="async"></div><h3>Đại lý &amp; tổng kho</h3><p>Danh mục rộng, nguồn hàng từ nhiều thương hiệu, báo giá theo số lượng để đại lý chủ động nhập và bán lại.</p></article>
-    <article class="z2 rv"><h3>Xưởng nội thất</h3><p>Bản lề, ray trượt, chốt liên kết, ốc vít và keo cho sản xuất tủ, lấy đủ hạng mục trong một lần đặt.</p><div class="pic"><img src="assets/img/sp-ray-truot-3-tang.webp" alt="Ray trượt ngăn kéo 3 tầng dùng trong sản xuất tủ" width="640" height="640" loading="lazy" decoding="async"></div></article>
-    <article class="z3 rv"><div class="pic"><img src="assets/img/category-kitchen-equipment.webp" alt="Công trình bếp hoàn thiện với thiết bị âm tủ và LED hắt" width="880" height="650" loading="lazy" decoding="async"></div></article>
-    <article class="z4 rv"><h3>Công trình &amp; nhà thiết kế</h3><p>Tư vấn chủng loại và màu hoàn thiện theo bản vẽ, đồng bộ từ tay nắm, phụ kiện cửa đến ánh sáng.</p>
-      <dl class="stats">
-        <div><dt>nhóm sản phẩm</dt><dd data-n="7">7</dd></div>
-        <div><dt>thương hiệu cung cấp</dt><dd data-n="13">13</dd></div>
-        <div><dt>ngày đổi trả hàng lỗi</dt><dd data-n="7">7</dd></div>
-        <div><dt>năm bảo hành tối đa, tùy sản phẩm</dt><dd data-n="10">10</dd></div>
-      </dl></article>
-  </div>
-</section>
-
-<!-- ===== SẢN PHẨM TIÊU BIỂU ===== -->
-<section class="prods" id="san-pham">
-  <div class="wrap">
-    <div class="phead">
-      <h2 class="giant split " id="h-sp">Sản phẩm <b>tiêu biểu</b></h2>
-      <a class="btn light" href="https://bluka.vn/cua-hang">Xem cửa hàng <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="chips" id="chips" aria-label="Lọc sản phẩm" role="group">
-      <button aria-pressed="true" data-f="">Tất cả</button><button aria-pressed="false" data-f="tay">Tay nắm tủ</button><button aria-pressed="false" data-f="go">Phụ kiện ngành gỗ</button><button aria-pressed="false" data-f="led">Đèn LED</button>
-    </div>
-    <div class="grid" id="grid">
-        <a class="p rv" style="--d:0.00s" data-c="go" href="https://bluka.vn/san-pham/ban-le-giam-chan-tu-bep-gia-re">
-          <div class="im"><img src="assets/img/sp-ban-le-giam-chan.webp" alt="Bản lề giảm chấn Blumk inox 304" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Phụ kiện ngành gỗ</small>
-          <h3>Bản lề giảm chấn Blumk inox 304</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.08s" data-c="go" href="https://bluka.vn/san-pham/ray-truot-ngan-keo-tu-3-tang">
-          <div class="im"><img src="assets/img/sp-ray-truot-3-tang.webp" alt="Ray trượt ngăn kéo FUKI 3 tầng" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Phụ kiện ngành gỗ</small>
-          <h3>Ray trượt ngăn kéo FUKI 3 tầng</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.16s" data-c="tay" href="https://bluka.vn/san-pham/tay-co-tu-ao-nhom">
-          <div class="im"><img src="assets/img/sp-tay-co-tu-ao.webp" alt="Tay co tủ áo nhôm" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Tay nắm tủ</small>
-          <h3>Tay co tủ áo nhôm</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.24s" data-c="led" href="https://bluka.vn/san-pham/thanh-nhom-dinh-hinh-led-12v">
-          <div class="im"><img src="assets/img/sp-thanh-nhom-led.webp" alt="Thanh nhôm định hình LED 12V" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Đèn LED trang trí</small>
-          <h3>Thanh nhôm định hình LED 12V</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.00s" data-c="tay" href="https://bluka.vn/san-pham/tay-nam-moc-am-tron">
-          <div class="im"><img src="assets/img/sp-tay-nam-moc-am-tron.webp" alt="Tay nắm móc âm tròn" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Tay nắm tủ</small>
-          <h3>Tay nắm móc âm tròn</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.08s" data-c="tay" href="https://bluka.vn/san-pham/tay-nam-ban-nguyet-hop-kim-bn">
-          <div class="im"><img src="assets/img/sp-tay-nam-ban-nguyet.webp" alt="Tay nắm bán nguyệt hợp kim BN" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Tay nắm tủ</small>
-          <h3>Tay nắm bán nguyệt hợp kim BN</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.16s" data-c="tay" href="https://bluka.vn/san-pham/num-tu-go-hop-kim-den-cho-canh-tu">
-          <div class="im"><img src="assets/img/sp-num-tu-den.webp" alt="Núm tủ gỗ hợp kim đen" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Tay nắm tủ</small>
-          <h3>Núm tủ gỗ hợp kim đen</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="p rv" style="--d:0.24s" data-c="go" href="https://bluka.vn/san-pham/chot-dot-go-am-2-chi-tiet">
-          <div class="im"><img src="assets/img/sp-chot-dot-go-am.webp" alt="Chốt đợt gỗ âm 2 chi tiết" width="640" height="640" loading="lazy" decoding="async"></div>
-          <small>Phụ kiện ngành gỗ</small>
-          <h3>Chốt đợt gỗ âm 2 chi tiết</h3>
-          <span class="go">Xem chi tiết <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
-        </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== MUA HÀNG ===== -->
-<section class="svc" id="mua-hang" data-tabs>
-  <div class="wrap"><h2 class="giant split " id="h-mh">Mua hàng <b>an tâm</b></h2></div>
-  <div class="pill rv"><div class="narrow" role="tablist" aria-label="Thông tin mua hàng">
-          <button role="tab" id="mh0" aria-controls="mhp0" aria-selected="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 8h8M8 12h5"/></svg><span>Tư vấn<br>báo giá</span></button>
-          <button role="tab" id="mh1" aria-controls="mhp1" aria-selected="false" tabindex=-1><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Thanh toán<br>linh hoạt</span></button>
-          <button role="tab" id="mh2" aria-controls="mhp2" aria-selected="false" tabindex=-1><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 4v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Giao hàng<br>toàn quốc</span></button>
-          <button role="tab" id="mh3" aria-controls="mhp3" aria-selected="false" tabindex=-1><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></svg><span>Đổi trả<br>bảo hành</span></button>
-  </div></div>
-  <div class="narrow">
-        <div class="sp in" role="tabpanel" id="mhp0" aria-labelledby="mh0">
-          <div class="pic"><img src="assets/img/sp-num-tu-den.webp" alt="" width="640" height="640" loading="lazy" decoding="async"></div>
-          <div class="note"><h3>Tư vấn &amp; báo giá</h3><ul><li>Gọi hoặc nhắn Zalo 092 893 0123 để được tư vấn chủng loại phù hợp với bản vẽ và ngân sách.</li><li>Gửi danh sách vật tư để nhận báo giá số lượng lớn cho đại lý, xưởng và công trình.</li><li>Có thể xem hàng trực tiếp tại 198 Cự Khê, Thanh Oai, Hà Nội. Bạn nên gọi trước để kiểm tra tồn kho.</li></ul></div>
-        </div>
-        <div class="sp" role="tabpanel" id="mhp1" aria-labelledby="mh1" hidden>
-          <div class="pic"><img src="assets/img/blog-design.webp" alt="" width="900" height="550" loading="lazy" decoding="async"></div>
-          <div class="note"><h3>Thanh toán linh hoạt</h3><ul><li>Thanh toán trực tiếp tại cửa hàng.</li><li>Nhận hàng rồi thanh toán (COD), xác nhận đơn qua điện thoại.</li><li>Chuyển khoản trước khi giao, sau khi nhân viên kiểm tra đơn và báo tổng tiền.</li></ul></div>
-        </div>
-        <div class="sp" role="tabpanel" id="mhp2" aria-labelledby="mh2" hidden>
-          <div class="pic"><img src="assets/img/category-lighting.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-          <div class="note"><h3>Giao hàng toàn quốc</h3><ul><li>Nội thành Hà Nội: giao nhanh bằng xe máy, phí được báo trước để bạn duyệt. Được kiểm tra hàng khi nhận.</li><li>Đơn không gấp: giao tiết kiệm qua đơn vị vận chuyển, phí tính theo trọng lượng.</li><li>Đơn lớn đi tỉnh: chuyển hàng ra bến và gửi nhà xe, cước theo nhà xe.</li></ul></div>
-        </div>
-        <div class="sp" role="tabpanel" id="mhp3" aria-labelledby="mh3" hidden>
-          <div class="pic"><img src="assets/img/category-door-hardware.webp" alt="" width="880" height="650" loading="lazy" decoding="async"></div>
-          <div class="note"><h3>Đổi trả &amp; bảo hành</h3><ul><li>Đổi trả trong 7 ngày từ khi nhận nếu hàng lỗi do nhà sản xuất hoặc vận chuyển, còn nguyên tem và thùng.</li><li>Thời hạn bảo hành theo từng sản phẩm, có dòng lên đến 10 năm.</li><li>Khi cần bảo hành, bạn giữ lại hóa đơn, phiếu xuất kho hoặc tin nhắn đặt hàng.</li></ul></div>
-        </div>
-  </div>
+<!-- ===== MỞ ĐẦU: LƯỚI GHÉP KHỐI ===== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="c1"><h1 id="h1"><span class="ln"><span>Phụ kiện nội thất tinh tế</span></span><span class="ln"><span>nâng tầm không gian</span></span></h1>
+    <p>BLUKA cung cấp vật tư và phụ kiện nội thất đa dạng, đồng hành cùng nhà thiết kế, đại lý và xưởng thi công.</p>
+    <a class="btn" href="#danh-muc">Khám phá sản phẩm<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+  <div class="c2 wipe"><img src="assets/img/hero-kitchen.webp" alt="Căn bếp hiện đại tủ xanh rêu và gỗ sáng, tay nắm màu đồng" width="1648" height="928" fetchpriority="high"></div>
+  <dl class="c3"><div><dt>nhóm sản phẩm</dt><dd data-n="7">7</dd></div><div><dt>thương hiệu cung cấp</dt><dd data-n="13">13</dd></div><div><dt>ngày đổi trả hàng lỗi</dt><dd data-n="7">7</dd></div><div><dt>năm bảo hành tối đa, tùy sản phẩm</dt><dd data-n="10">10</dd></div></dl>
+  <a class="c4" href="#bao-gia"><strong>Giá sỉ cho đại lý và xưởng nội thất</strong><span>Nhận báo giá</span><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+  <div class="c5 wipe"><img src="assets/img/catalog-hardware.webp" alt="Bộ sưu tập tay nắm tủ, núm tủ và bản lề nhiều màu hoàn thiện" width="1000" height="1000"></div>
 </section>
 
 <!-- ===== THƯƠNG HIỆU ===== -->
 <section class="brands" aria-label="Thương hiệu BLUKA cung cấp"><div class="track"><ul><li>Bluka</li><li>Faster</li><li>Hafele</li><li>Eurogold</li><li>Garis</li><li>Cariny</li><li>Blum</li><li>Blumk</li><li>Grop</li><li>Taki</li><li>Fluco</li><li>Fuki</li><li>Bosseu</li></ul><ul aria-hidden="true"><li>Bluka</li><li>Faster</li><li>Hafele</li><li>Eurogold</li><li>Garis</li><li>Cariny</li><li>Blum</li><li>Blumk</li><li>Grop</li><li>Taki</li><li>Fluco</li><li>Fuki</li><li>Bosseu</li></ul></div></section>
 
-<!-- ===== TIN TỨC ===== -->
-<section class="news" id="tin-tuc">
-  <div class="wrap">
-    <h2 class="giant split " id="h-tt"><b>Bluka.</b> Góc chia sẻ</h2>
-    <article class="feat rv">
-      <div><span class="badge">Tin nổi bật</span>
-        <h3><a href="https://bluka.vn/nguon-cung-cap-den-led-trang-tri.html">Top 5 nguồn cung cấp đèn LED trang trí chất lượng tại Việt Nam</a></h3>
-        <p>Gợi ý các nguồn đèn LED cho tủ bếp, tủ áo và kệ trưng bày, dành cho xưởng và gia chủ đang tìm hàng.</p>
-        <time datetime="2022-06-10">10/06/2022</time>
-        <a class="btn" href="https://bluka.vn/nguon-cung-cap-den-led-trang-tri.html" aria-label="Đọc bài về nguồn cung cấp đèn LED">Đọc bài viết <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
-      <div class="pic"><img src="assets/img/blog-lighting.webp" alt="Căn bếp với đèn LED hắt dưới tủ và kệ trang trí" width="900" height="550" loading="lazy" decoding="async"></div>
+<!-- ===== DANH MỤC: KHUNG MỞ RỘNG ===== -->
+<section class="sec" id="danh-muc"><div class="w">
+  <header class="sh"><h2 id="h-dm" class="up"><span>Chọn phụ kiện theo danh mục</span></h2><a class="lk" href="https://bluka.vn/cua-hang">Xem cửa hàng<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></header>
+  <div class="panels" id="panels">
+    <article class="panel on">
+      <img src="assets/img/category-handles.webp" alt="Tay nắm tủ BLUKA" width="880" height="650" loading="lazy" decoding="async">
+      <h3><button aria-expanded="true" aria-controls="dm-tay-nam-tu"><span>Tay nắm tủ</span><svg class="ico plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+      <div class="pd" id="dm-tay-nam-tu"><p>Tay nắm âm, tay nắm móc, núm tròn, kiểu cổ điển và hiện đại cho tủ bếp, tủ áo và ngăn kéo.</p><div class="tags"><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-am">Tay nắm âm</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-moc">Tay nắm móc</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-num-tron">Núm tròn</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-tu-co-dien">Cổ điển</a><a href="https://bluka.vn/danh-muc/tay-nam-tu/tay-nam-tu-hien-dai">Hiện đại</a></div><a class="btn" href="https://bluka.vn/danh-muc/tay-nam-tu">Xem tay nắm tủ<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
     </article>
-    <div class="nh"><h3>Tin khác</h3><div class="ar"><button id="nPrev" aria-label="Tin trước"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button id="nNext" aria-label="Tin tiếp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div></div>
+    <article class="panel">
+      <img src="assets/img/category-furniture-hardware.webp" alt="Phụ kiện ngành gỗ BLUKA" width="880" height="650" loading="lazy" decoding="async">
+      <h3><button aria-expanded="false" aria-controls="dm-phu-kien-nganh-go"><span>Phụ kiện ngành gỗ</span><svg class="ico plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+      <div class="pd" id="dm-phu-kien-nganh-go"><p>Bản lề, ray trượt, chốt liên kết, ốc vít, keo dán và khóa tủ cho xưởng mộc và đội thi công.</p><div class="tags"><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/ban-le">Bản lề</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/ray-truot">Ray trượt</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/chot-go">Chốt gỗ</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/khoa-tu-go">Khóa tủ gỗ</a><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go/dinh-oc-vit">Đinh ốc vít</a></div><a class="btn" href="https://bluka.vn/danh-muc/phu-kien-nganh-go">Xem phụ kiện ngành gỗ<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+    </article>
+    <article class="panel">
+      <img src="assets/img/category-lighting.webp" alt="Đèn LED trang trí BLUKA" width="880" height="650" loading="lazy" decoding="async">
+      <h3><button aria-expanded="false" aria-controls="dm-den-led-trang-tri"><span>Đèn LED trang trí</span><svg class="ico plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+      <div class="pd" id="dm-den-led-trang-tri"><p>LED thanh nhôm, đèn gắn bản lề, công tắc cảm biến và nguồn 12V cho tủ bếp, tủ áo, kệ trưng bày.</p><div class="tags"><a href="https://bluka.vn/danh-muc/den-led-trang-tri/led-thanh-nhom">LED thanh nhôm</a><a href="https://bluka.vn/danh-muc/den-led-trang-tri/den-led-ban-le">LED bản lề</a><a href="https://bluka.vn/danh-muc/den-led-trang-tri/cong-tac-cam-bien">Công tắc cảm biến</a><a href="https://bluka.vn/danh-muc/den-led-trang-tri/nguon-12v">Nguồn 12V</a></div><a class="btn" href="https://bluka.vn/danh-muc/den-led-trang-tri">Xem đèn LED trang trí<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+    </article>
+    <article class="panel">
+      <img src="assets/img/category-kitchen-accessories.webp" alt="Phụ kiện tủ bếp BLUKA" width="880" height="650" loading="lazy" decoding="async">
+      <h3><button aria-expanded="false" aria-controls="dm-phu-kien-bep"><span>Phụ kiện tủ bếp</span><svg class="ico plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+      <div class="pd" id="dm-phu-kien-bep"><p>Phụ kiện cho tủ bếp dưới và các khoang tủ khác, giúp tận dụng không gian và thao tác thuận tay.</p><div class="tags"><a href="https://bluka.vn/danh-muc/phu-kien-bep/phu-kien-tu-bep-duoi">Tủ bếp dưới</a><a href="https://bluka.vn/danh-muc/phu-kien-bep/phu-kien-tu-bep-khac">Tủ bếp khác</a></div><a class="btn" href="https://bluka.vn/danh-muc/phu-kien-bep">Xem phụ kiện tủ bếp<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+    </article>
+    <article class="panel">
+      <img src="assets/img/category-kitchen-equipment.webp" alt="Thiết bị bếp BLUKA" width="880" height="650" loading="lazy" decoding="async">
+      <h3><button aria-expanded="false" aria-controls="dm-thiet-bi-bep"><span>Thiết bị bếp</span><svg class="ico plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+      <div class="pd" id="dm-thiet-bi-bep"><p>Thiết bị bếp đồng bộ với tủ và phụ kiện, để căn bếp hoàn thiện từ một đầu mối cung ứng.</p><div class="tags"></div><a class="btn" href="https://bluka.vn/danh-muc/thiet-bi-bep">Xem thiết bị bếp<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+    </article>
+    <article class="panel">
+      <img src="assets/img/category-door-hardware.webp" alt="Phụ kiện cửa BLUKA" width="880" height="650" loading="lazy" decoding="async">
+      <h3><button aria-expanded="false" aria-controls="dm-phu-kien-cua"><span>Phụ kiện cửa</span><svg class="ico plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+      <div class="pd" id="dm-phu-kien-cua"><p>Phụ kiện hoàn thiện cho cửa đi và cửa nội thất, đồng bộ màu sắc với hệ tay nắm trong nhà.</p><div class="tags"></div><a class="btn" href="https://bluka.vn/danh-muc/phu-kien-cua">Xem phụ kiện cửa<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>
+    </article>
   </div>
-  <div class="rail" id="rail" tabindex="0" role="region" aria-label="Danh sách tin tức">
-        <a class="nc" href="https://bluka.vn/nguon-mua-si-phu-kien-nganh-go.html"><h4>Top 9 nguồn mua sỉ phụ kiện ngành gỗ giá rẻ, uy tín</h4><p>Những đầu mối cung cấp bản lề, ray trượt, ốc vít và vật tư mộc mà xưởng có thể tham khảo khi nhập hàng.</p><div class="ft"><time datetime="2022-06-09">09/06/2022</time><span class="rnd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></div></a>
-        <a class="nc" href="https://bluka.vn/nguon-hang-tay-nam-tu.html"><h4>Top 7 nguồn hàng tay nắm tủ buôn sỉ lẻ uy tín</h4><p>So sánh các nguồn hàng tay nắm tủ và những điểm nên kiểm tra trước khi đặt số lượng lớn.</p><div class="ft"><time datetime="2022-06-07">07/06/2022</time><span class="rnd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></div></a>
-        <a class="nc" href="https://bluka.vn/tin-tuc/chia-se-kinh-nghiem"><h4>Chia sẻ kinh nghiệm</h4><p>Mẹo chọn và lắp đặt phụ kiện nội thất từ thực tế thi công.</p><div class="ft"><span class="badge">Chuyên mục</span><span class="rnd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></div></a>
-        <a class="nc" href="https://bluka.vn/tin-tuc/review-san-pham"><h4>Review sản phẩm</h4><p>Đánh giá các dòng phụ kiện đang có tại BLUKA.</p><div class="ft"><span class="badge">Chuyên mục</span><span class="rnd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></div></a>
-        <a class="nc" href="https://bluka.vn/tin-tuc/nguon-hang"><h4>Nguồn hàng</h4><p>Thông tin nguồn hàng cho đại lý và xưởng nội thất.</p><div class="ft"><span class="badge">Chuyên mục</span><span class="rnd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></div></a>
+</div></section>
+
+<!-- ===== SẢN PHẨM ===== -->
+<section class="sec tight" id="san-pham"><div class="w">
+  <header class="sh"><h2 id="h-sp" class="up"><span>Sản phẩm tiêu biểu</span></h2><div class="chips" id="chips" role="group" aria-label="Lọc sản phẩm"><button aria-pressed="true" data-f="">Tất cả</button><button aria-pressed="false" data-f="tay">Tay nắm tủ</button><button aria-pressed="false" data-f="go">Phụ kiện ngành gỗ</button><button aria-pressed="false" data-f="led">Đèn LED</button></div></header>
+  <div class="grid" id="grid">
+      <a class="p" data-c="go" href="https://bluka.vn/san-pham/ban-le-giam-chan-tu-bep-gia-re"><div class="pi"><img src="assets/img/sp-ban-le-giam-chan.webp" alt="Bản lề giảm chấn Blumk inox 304" width="640" height="640" loading="lazy" decoding="async"></div><small>Phụ kiện ngành gỗ</small><h3>Bản lề giảm chấn Blumk inox 304</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="go" href="https://bluka.vn/san-pham/ray-truot-ngan-keo-tu-3-tang"><div class="pi"><img src="assets/img/sp-ray-truot-3-tang.webp" alt="Ray trượt ngăn kéo FUKI 3 tầng" width="640" height="640" loading="lazy" decoding="async"></div><small>Phụ kiện ngành gỗ</small><h3>Ray trượt ngăn kéo FUKI 3 tầng</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="tay" href="https://bluka.vn/san-pham/tay-co-tu-ao-nhom"><div class="pi"><img src="assets/img/sp-tay-co-tu-ao.webp" alt="Tay co tủ áo nhôm" width="640" height="640" loading="lazy" decoding="async"></div><small>Tay nắm tủ</small><h3>Tay co tủ áo nhôm</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="led" href="https://bluka.vn/san-pham/thanh-nhom-dinh-hinh-led-12v"><div class="pi"><img src="assets/img/sp-thanh-nhom-led.webp" alt="Thanh nhôm định hình LED 12V" width="640" height="640" loading="lazy" decoding="async"></div><small>Đèn LED trang trí</small><h3>Thanh nhôm định hình LED 12V</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="tay" href="https://bluka.vn/san-pham/tay-nam-moc-am-tron"><div class="pi"><img src="assets/img/sp-tay-nam-moc-am-tron.webp" alt="Tay nắm móc âm tròn" width="640" height="640" loading="lazy" decoding="async"></div><small>Tay nắm tủ</small><h3>Tay nắm móc âm tròn</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="tay" href="https://bluka.vn/san-pham/tay-nam-ban-nguyet-hop-kim-bn"><div class="pi"><img src="assets/img/sp-tay-nam-ban-nguyet.webp" alt="Tay nắm bán nguyệt hợp kim BN" width="640" height="640" loading="lazy" decoding="async"></div><small>Tay nắm tủ</small><h3>Tay nắm bán nguyệt hợp kim BN</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="tay" href="https://bluka.vn/san-pham/num-tu-go-hop-kim-den-cho-canh-tu"><div class="pi"><img src="assets/img/sp-num-tu-den.webp" alt="Núm tủ gỗ hợp kim đen" width="640" height="640" loading="lazy" decoding="async"></div><small>Tay nắm tủ</small><h3>Núm tủ gỗ hợp kim đen</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="p" data-c="go" href="https://bluka.vn/san-pham/chot-dot-go-am-2-chi-tiet"><div class="pi"><img src="assets/img/sp-chot-dot-go-am.webp" alt="Chốt đợt gỗ âm 2 chi tiết" width="640" height="640" loading="lazy" decoding="async"></div><small>Phụ kiện ngành gỗ</small><h3>Chốt đợt gỗ âm 2 chi tiết</h3><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
   </div>
-</section>
+</div></section>
+
+<!-- ===== GIỚI THIỆU ===== -->
+<section class="sec ink" id="gioi-thieu"><div class="w ab">
+  <div class="abl"><h2 class="up"><span>Vì sao chọn BLUKA</span></h2>
+    <p>BLUKA – Vật tư nội thất 3 miền chuyên sỉ và lẻ phụ kiện ngành gỗ, tay nắm tủ, phụ kiện bếp, đèn LED và các giải pháp phục vụ thi công nội thất.</p>
+    <a class="btn" href="https://bluka.vn/gioi-thieu">Tìm hiểu về BLUKA<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+    <div class="ph wipe"><img src="assets/img/detail-door.webp" alt="Tay nắm cửa và bản lề âm trên cửa gỗ sồi" width="960" height="1050" loading="lazy" decoding="async"></div></div>
+  <ul class="vals">
+      <li class="up2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><h3>Danh mục đa dạng</h3><p>Nhiều dòng vật tư và phụ kiện phục vụ thi công nội thất, từ chi tiết cơ bản như ốc vít, chốt gỗ đến tay nắm, ray trượt, đèn LED và thiết bị bếp.</p></li>
+      <li class="up2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></svg><h3>Chú trọng chất lượng</h3><p>Sản phẩm được chọn lọc từ các thương hiệu quen thuộc với thợ và xưởng, kiểm tra nguồn cung và chủng loại trước khi đến tay khách hàng.</p></li>
+      <li class="up2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l4-5h4l3 3-3 3M21 12l-4-5h-3M7 15l4 4 6-5"/></svg><h3>Đồng hành cùng đối tác</h3><p>Tư vấn sản phẩm, báo giá số lượng lớn và cung ứng ổn định cho đại lý, xưởng sản xuất và đơn vị thi công.</p></li>
+  </ul>
+</div></section>
+
+<!-- ===== GIẢI PHÁP: THẺ XẾP CHỒNG ===== -->
+<section class="sec" id="giai-phap"><div class="w">
+  <header class="sh"><h2 id="h-gp" class="up"><span>Giải pháp cho từng khách hàng</span></h2></header>
+  <div class="stack">
+    <article class="st s0"><div class="tx"><h3>Đại lý &amp; tổng kho</h3><p>Danh mục rộng, nguồn hàng từ nhiều thương hiệu, báo giá theo số lượng để đại lý chủ động nhập và bán lại.</p><a class="btn" href="#bao-gia">Nhận báo giá<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div><div class="ph"><img src="assets/img/category-furniture-hardware.webp" alt="Bản lề, tay nắm và núm tủ cho đại lý phụ kiện" width="880" height="650" loading="lazy" decoding="async"></div></article>
+    <article class="st s1"><div class="tx"><h3>Xưởng nội thất</h3><p>Bản lề, ray trượt, chốt liên kết, ốc vít và keo cho sản xuất tủ, lấy đủ hạng mục trong một lần đặt.</p><a class="btn" href="#bao-gia">Nhận báo giá<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div><div class="ph"><img src="assets/img/sp-ray-truot-3-tang.webp" alt="Ray trượt ngăn kéo 3 tầng dùng trong sản xuất tủ" width="640" height="640" loading="lazy" decoding="async"></div></article>
+    <article class="st s2"><div class="tx"><h3>Công trình &amp; nhà thiết kế</h3><p>Tư vấn chủng loại và màu hoàn thiện theo bản vẽ, đồng bộ từ tay nắm, phụ kiện cửa đến ánh sáng.</p><a class="btn" href="#bao-gia">Nhận báo giá<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div><div class="ph"><img src="assets/img/about-bluka.webp" alt="Không gian bếp mở liền phòng khách với hệ tủ gỗ và xanh rêu" width="1100" height="990" loading="lazy" decoding="async"></div></article>
+  </div>
+</div></section>
+
+<!-- ===== MUA HÀNG: DÒNG QUY TRÌNH ===== -->
+<section class="sec grey" id="mua-hang"><div class="w">
+  <header class="sh"><h2 id="h-mh" class="up"><span>Mua hàng tại BLUKA</span></h2><a class="lk" href="https://bluka.vn/chinh-sach-mua-ban">Chính sách mua bán<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></header>
+  <ol class="flow" id="flow">
+      <li class="up2"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 8h8M8 12h5"/></svg></i><h3>Tư vấn &amp; báo giá</h3><ul><li>Gọi hoặc nhắn Zalo 092 893 0123 để được tư vấn chủng loại phù hợp với bản vẽ và ngân sách.</li><li>Gửi danh sách vật tư để nhận báo giá số lượng lớn cho đại lý, xưởng và công trình.</li><li>Có thể xem hàng trực tiếp tại 198 Cự Khê, Thanh Oai, Hà Nội. Bạn nên gọi trước để kiểm tra tồn kho.</li></ul></li>
+      <li class="up2"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></i><h3>Thanh toán linh hoạt</h3><ul><li>Thanh toán trực tiếp tại cửa hàng.</li><li>Nhận hàng rồi thanh toán (COD), xác nhận đơn qua điện thoại.</li><li>Chuyển khoản trước khi giao, sau khi nhân viên kiểm tra đơn và báo tổng tiền.</li></ul></li>
+      <li class="up2"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 4v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></i><h3>Giao hàng toàn quốc</h3><ul><li>Nội thành Hà Nội: giao nhanh bằng xe máy, phí được báo trước để bạn duyệt. Được kiểm tra hàng khi nhận.</li><li>Đơn không gấp: giao tiết kiệm qua đơn vị vận chuyển, phí tính theo trọng lượng.</li><li>Đơn lớn đi tỉnh: chuyển hàng ra bến và gửi nhà xe, cước theo nhà xe.</li></ul></li>
+      <li class="up2"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></svg></i><h3>Đổi trả &amp; bảo hành</h3><ul><li>Đổi trả trong 7 ngày từ khi nhận nếu hàng lỗi do nhà sản xuất hoặc vận chuyển, còn nguyên tem và thùng.</li><li>Thời hạn bảo hành theo từng sản phẩm, có dòng lên đến 10 năm.</li><li>Khi cần bảo hành, bạn giữ lại hóa đơn, phiếu xuất kho hoặc tin nhắn đặt hàng.</li></ul></li>
+  </ol>
+</div></section>
+
+<!-- ===== TIN TỨC ===== -->
+<section class="sec" id="tin-tuc"><div class="w">
+  <header class="sh"><h2 id="h-tt" class="up"><span>Góc chia sẻ</span></h2><a class="lk" href="https://bluka.vn/tin-tuc">Tất cả bài viết<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></header>
+  <div class="nw">
+    <a class="nf" href="https://bluka.vn/nguon-cung-cap-den-led-trang-tri.html"><div class="ph wipe"><img src="assets/img/category-lighting.webp" alt="Căn bếp với đèn LED hắt dưới tủ và kệ trang trí" width="880" height="650" loading="lazy" decoding="async"></div><time datetime="2022-06-10">10/06/2022</time><h3>Top 5 nguồn cung cấp đèn LED trang trí chất lượng tại Việt Nam</h3><p>Gợi ý các nguồn đèn LED cho tủ bếp, tủ áo và kệ trưng bày, dành cho xưởng và gia chủ đang tìm hàng.</p></a>
+    <div>
+      <a class="nr" href="https://bluka.vn/nguon-mua-si-phu-kien-nganh-go.html"><time datetime="2022-06-09">09/06/2022</time><div><h3>Top 9 nguồn mua sỉ phụ kiện ngành gỗ giá rẻ, uy tín</h3><p>Những đầu mối cung cấp bản lề, ray trượt, ốc vít và vật tư mộc mà xưởng có thể tham khảo khi nhập hàng.</p></div><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="nr" href="https://bluka.vn/nguon-hang-tay-nam-tu.html"><time datetime="2022-06-07">07/06/2022</time><div><h3>Top 7 nguồn hàng tay nắm tủ buôn sỉ lẻ uy tín</h3><p>So sánh các nguồn hàng tay nắm tủ và những điểm nên kiểm tra trước khi đặt số lượng lớn.</p></div><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="nr" href="https://bluka.vn/tin-tuc/chia-se-kinh-nghiem"><span class="tg">Chuyên mục</span><div><h3>Chia sẻ kinh nghiệm</h3><p>Mẹo chọn và lắp đặt phụ kiện nội thất từ thực tế thi công.</p></div><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="nr" href="https://bluka.vn/tin-tuc/review-san-pham"><span class="tg">Chuyên mục</span><div><h3>Review sản phẩm</h3><p>Đánh giá các dòng phụ kiện đang có tại BLUKA.</p></div><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <a class="nr" href="https://bluka.vn/tin-tuc/nguon-hang"><span class="tg">Chuyên mục</span><div><h3>Nguồn hàng</h3><p>Thông tin nguồn hàng cho đại lý và xưởng nội thất.</p></div><svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+    </div>
+  </div>
+</div></section>
 
 <!-- ===== HỎI ĐÁP + BÁO GIÁ ===== -->
-<section class="ask" id="lien-he">
-  <div class="wrap">
-    <div class="rv"><h2>Câu hỏi <b>thường gặp</b></h2>
-          <details open><summary>BLUKA cung cấp những sản phẩm gì?</summary><p>BLUKA bán sỉ và lẻ tay nắm tủ, phụ kiện ngành gỗ (bản lề, ray trượt, chốt, ốc vít, keo, khóa tủ), đèn LED trang trí, phụ kiện tủ bếp, thiết bị bếp, phụ kiện cửa và phụ kiện kính.</p></details>
-          <details><summary>Đại lý, xưởng nội thất muốn lấy giá sỉ thì làm thế nào?</summary><p>Bạn gửi danh sách sản phẩm và số lượng qua Zalo hoặc điện thoại 092 893 0123, hoặc điền mẫu báo giá trên trang này. Nhân viên sẽ kiểm tra tồn kho và báo giá theo số lượng.</p></details>
-          <details><summary>Tôi có được kiểm tra hàng trước khi thanh toán không?</summary><p>Với đơn giao nhanh nội thành Hà Nội, bạn được kiểm tra hàng khi nhận. BLUKA cũng nhận thanh toán khi giao hàng (COD) và chuyển khoản.</p></details>
-          <details><summary>Chính sách đổi trả và bảo hành ra sao?</summary><p>Sản phẩm lỗi do nhà sản xuất hoặc do vận chuyển được đổi trong 7 ngày kể từ khi nhận, với điều kiện còn nguyên tem bảo hành và thùng hàng. Thời hạn bảo hành tùy sản phẩm, có dòng lên đến 10 năm.</p></details>
-          <details><summary>Cửa hàng BLUKA ở đâu?</summary><p>Cửa hàng tại 198 Cự Khê, Thanh Oai, Hà Nội. Bạn nên gọi 092 893 0123 trước khi đến để kiểm tra hàng có sẵn.</p></details>
-          <details><summary>Xem đầy đủ chính sách ở đâu?</summary><p>Bạn đọc tại trang <a href="https://bluka.vn/chinh-sach-mua-ban">Chính sách mua bán</a>.</p></details></div>
-    <form class="form rv" id="bao-gia">
-      <h2>Nhận <b>báo giá</b></h2>
-      <div class="two">
-        <label class="f">Họ tên<input id="fName" name="name" autocomplete="name" required></label>
-        <label class="f">Số điện thoại<input id="fTel" name="tel" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ .\-]{9,16}" title="Nhập số điện thoại, ví dụ 0912 345 678" required></label>
-      </div>
-      <label class="f">Nhóm sản phẩm<select id="fCat" name="cat"><option>Tay nắm tủ</option><option>Phụ kiện ngành gỗ</option><option>Đèn LED trang trí</option><option>Phụ kiện tủ bếp</option><option>Thiết bị bếp</option><option>Phụ kiện cửa</option><option>Nhiều nhóm sản phẩm</option></select></label>
-      <label class="f">Sản phẩm và số lượng cần báo giá<textarea id="fMsg" name="msg" placeholder="Ví dụ: 200 bản lề giảm chấn, 50 bộ ray trượt 45 cm"></textarea></label>
-      <button class="btn light" type="submit">Soạn yêu cầu báo giá <svg class="ico arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-      <div class="done" id="done" role="status" hidden></div>
-    </form>
-  </div>
-</section>
+<section class="ask" id="lien-he"><div class="fa"><h2 class="up"><span>Câu hỏi thường gặp</span></h2>
+      <details open><summary>BLUKA cung cấp những sản phẩm gì?</summary><p>BLUKA bán sỉ và lẻ tay nắm tủ, phụ kiện ngành gỗ (bản lề, ray trượt, chốt, ốc vít, keo, khóa tủ), đèn LED trang trí, phụ kiện tủ bếp, thiết bị bếp, phụ kiện cửa và phụ kiện kính.</p></details>
+      <details><summary>Đại lý, xưởng nội thất muốn lấy giá sỉ thì làm thế nào?</summary><p>Bạn gửi danh sách sản phẩm và số lượng qua Zalo hoặc điện thoại 092 893 0123, hoặc điền mẫu báo giá trên trang này. Nhân viên sẽ kiểm tra tồn kho và báo giá theo số lượng.</p></details>
+      <details><summary>Tôi có được kiểm tra hàng trước khi thanh toán không?</summary><p>Với đơn giao nhanh nội thành Hà Nội, bạn được kiểm tra hàng khi nhận. BLUKA cũng nhận thanh toán khi giao hàng (COD) và chuyển khoản.</p></details>
+      <details><summary>Chính sách đổi trả và bảo hành ra sao?</summary><p>Sản phẩm lỗi do nhà sản xuất hoặc do vận chuyển được đổi trong 7 ngày kể từ khi nhận, với điều kiện còn nguyên tem bảo hành và thùng hàng. Thời hạn bảo hành tùy sản phẩm, có dòng lên đến 10 năm.</p></details>
+      <details><summary>Cửa hàng BLUKA ở đâu?</summary><p>Cửa hàng tại 198 Cự Khê, Thanh Oai, Hà Nội. Bạn nên gọi 092 893 0123 trước khi đến để kiểm tra hàng có sẵn.</p></details></div>
+  <form id="bao-gia"><h2 class="up"><span>Nhận báo giá</span></h2><p>Gửi danh sách vật tư, BLUKA kiểm tra tồn kho và báo giá theo số lượng.</p>
+    <div class="two"><label class="f">Họ tên<input id="fName" name="name" autocomplete="name" required></label>
+    <label class="f">Số điện thoại<input id="fTel" name="tel" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ .\-]{9,16}" title="Nhập số điện thoại, ví dụ 0912 345 678" required></label></div>
+    <label class="f">Nhóm sản phẩm<select id="fCat" name="cat"><option>Tay nắm tủ</option><option>Phụ kiện ngành gỗ</option><option>Đèn LED trang trí</option><option>Phụ kiện tủ bếp</option><option>Thiết bị bếp</option><option>Phụ kiện cửa</option><option>Nhiều nhóm sản phẩm</option></select></label>
+    <label class="f">Sản phẩm và số lượng cần báo giá<textarea id="fMsg" name="msg" placeholder="Ví dụ: 200 bản lề giảm chấn, 50 bộ ray trượt 45 cm"></textarea></label>
+    <button class="btn dark" type="submit">Soạn yêu cầu báo giá<svg class="ico go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></button>
+    <div class="done" id="done" role="status" hidden></div>
+  </form></section>
 </main>
 
 <!-- ===== FOOTER ===== -->
-<footer>
-  <div class="wm" aria-hidden="true">bluka</div><svg class="outline" viewBox="15 5 180 270" aria-hidden="true"><path pathLength="1" d="M20 10H60V112.900A85 85 0 1 1 20 185Z"/><circle pathLength="1" cx="105" cy="185" r="43"/></svg>
-  <div class="wrap">
-    <div class="fg">
-      <div><a class="logo" href="#top" aria-label="BLUKA, về đầu trang">bluka<small>VẬT TƯ NỘI THẤT 3 MIỀN</small></a>
-        <p>Đối tác cung ứng vật tư và phụ kiện nội thất cho đại lý, xưởng sản xuất và công trình.</p></div>
-      <div><h3>Sản phẩm</h3><ul><li><a href="https://bluka.vn/danh-muc/tay-nam-tu">Tay nắm tủ</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go">Phụ kiện ngành gỗ</a></li><li><a href="https://bluka.vn/danh-muc/den-led-trang-tri">Đèn LED trang trí</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-bep">Phụ kiện tủ bếp</a></li><li><a href="https://bluka.vn/danh-muc/thiet-bi-bep">Thiết bị bếp</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-cua">Phụ kiện cửa</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-kinh">Phụ kiện kính</a></li></ul></div>
-      <div><h3>Thông tin</h3><ul><li><a href="https://bluka.vn/gioi-thieu">Giới thiệu</a></li><li><a href="https://bluka.vn/cua-hang">Cửa hàng</a></li><li><a href="https://bluka.vn/tin-tuc">Tin tức</a></li><li><a href="https://bluka.vn/chinh-sach-mua-ban">Chính sách mua bán</a></li><li><a href="https://bluka.vn/chinh-sach-bao-mat">Chính sách bảo mật</a></li><li><a href="https://www.facebook.com/vattunoithat3mien" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/blukavn" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCmQ2IXCQPg_FFfprRcDZE1g" rel="noopener">YouTube</a></li></ul></div>
-      <dl><dt>Điện thoại</dt><dd><a href="tel:+84928930123">092 893 0123</a></dd><dt>Email</dt><dd><a href="mailto:bluka.vn@gmail.com">bluka.vn@gmail.com</a></dd><dt>Địa chỉ</dt><dd>198 Cự Khê, Thanh Oai, Hà Nội<br><a href="https://www.google.com/maps/search/?api=1&amp;query=198+C%E1%BB%B1+Kh%C3%AA+Thanh+Oai+H%C3%A0+N%E1%BB%99i" rel="noopener">Chỉ đường trên Google Maps</a></dd></dl>
-    </div>
-    <div class="cr"><span>© 2026 BLUKA</span><span>Công ty TNHH Đầu tư và Phát triển Thương mại Nhật Anh</span></div>
+<footer><div class="w">
+  <div class="ft"><a class="logo" href="#top" aria-label="BLUKA, về đầu trang">bluka</a><a class="bigtel" href="tel:+84928930123">092 893 0123</a></div>
+  <div class="fg">
+    <p>Đối tác cung ứng vật tư và phụ kiện nội thất cho đại lý, xưởng sản xuất và công trình.</p>
+    <div><h3>Sản phẩm</h3><ul><li><a href="https://bluka.vn/danh-muc/tay-nam-tu">Tay nắm tủ</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-nganh-go">Phụ kiện ngành gỗ</a></li><li><a href="https://bluka.vn/danh-muc/den-led-trang-tri">Đèn LED trang trí</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-bep">Phụ kiện tủ bếp</a></li><li><a href="https://bluka.vn/danh-muc/thiet-bi-bep">Thiết bị bếp</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-cua">Phụ kiện cửa</a></li><li><a href="https://bluka.vn/danh-muc/phu-kien-kinh">Phụ kiện kính</a></li></ul></div>
+    <div><h3>Thông tin</h3><ul><li><a href="https://bluka.vn/gioi-thieu">Giới thiệu</a></li><li><a href="https://bluka.vn/cua-hang">Cửa hàng</a></li><li><a href="https://bluka.vn/tin-tuc">Tin tức</a></li><li><a href="https://bluka.vn/chinh-sach-mua-ban">Chính sách mua bán</a></li><li><a href="https://bluka.vn/chinh-sach-bao-mat">Chính sách bảo mật</a></li></ul></div>
+    <div><h3>Liên hệ</h3><ul><li>198 Cự Khê, Thanh Oai, Hà Nội</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=198+C%E1%BB%B1+Kh%C3%AA+Thanh+Oai+H%C3%A0+N%E1%BB%99i" rel="noopener">Chỉ đường trên Google Maps</a></li><li><a href="mailto:bluka.vn@gmail.com">bluka.vn@gmail.com</a></li><li><a href="https://www.facebook.com/vattunoithat3mien" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/blukavn" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCmQ2IXCQPg_FFfprRcDZE1g" rel="noopener">YouTube</a></li></ul></div>
   </div>
-</footer>
+  <div class="cr"><span>© 2026 BLUKA</span><span>Công ty TNHH Đầu tư và Phát triển Thương mại Nhật Anh</span></div>
+</div></footer>
 
-<!-- ===== NÚT NỔI ===== -->
-<div class="float">
-  <a class="call" href="tel:+84928930123" aria-label="Gọi 092 893 0123"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></a>
-  <a href="https://zalo.me/0928930123" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo</a>
-  <a href="https://www.facebook.com/vattunoithat3mien" target="_blank" rel="noopener" aria-label="Facebook BLUKA"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M14 21v-8h3l.500-3.500H14V7.500c0-1 .500-1.500 1.700-1.500h2V3h-2.700C12 3 10.500 4.700 10.500 7.200v2.300H8V13h2.500v8z"/></svg></a>
-  <a href="mailto:bluka.vn@gmail.com" aria-label="Gửi email"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
-  <a class="top" id="toTop" href="#top" aria-label="Lên đầu trang"><svg class="pg" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="21.900"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a>
-</div>
-<nav class="bar" aria-label="Liên hệ nhanh">
-  <a href="tel:+84928930123"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg>Hotline</a>
-  <a href="https://zalo.me/0928930123" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg>Zalo</a>
-  <a href="#danh-muc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Sản phẩm</a>
-  <a href="#bao-gia"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg>Báo giá</a>
-</nav>
+<!-- ===== LIÊN HỆ NHANH ===== -->
+<nav class="dock" aria-label="Liên hệ nhanh"><a href="tel:+84928930123"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><span>Gọi ngay</span></a><a href="https://zalo.me/0928930123" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg><span>Zalo</span></a><a href="#bao-gia"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg><span>Báo giá</span></a></nav>
 
 <!-- ===== TÌM KIẾM ===== -->
-<dialog class="find" id="find" aria-label="Tìm sản phẩm">
-  <button class="x" id="closeFind" aria-label="Đóng tìm kiếm">×</button>
-  <div class="narrow">
-    <form action="https://bluka.vn/" method="get"><input id="q" name="s" type="search" placeholder="Bạn cần tìm phụ kiện nào?" aria-label="Từ khóa" autocomplete="off" required><button aria-label="Tìm trên bluka.vn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></form>
-    <div class="res" id="res" aria-live="polite"></div>
-  </div>
-</dialog>
+<dialog class="find" id="find" aria-label="Tìm sản phẩm"><div class="fb">
+  <form action="https://bluka.vn/" method="get"><input id="q" name="s" type="search" placeholder="Bạn cần tìm phụ kiện nào?" aria-label="Từ khóa" autocomplete="off" required><button class="sq" aria-label="Tìm trên bluka.vn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button><button class="sq" type="button" id="closeFind" aria-label="Đóng tìm kiếm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+  <div class="res" id="res" aria-live="polite"></div>
+</div></dialog>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
